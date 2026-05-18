@@ -1,0 +1,6 @@
+f = open("write.txt","wt")
+f.write("this is a write file")
+f.close()
+f = open("write.txt","rt")
+print(f.read())
+f.close()
